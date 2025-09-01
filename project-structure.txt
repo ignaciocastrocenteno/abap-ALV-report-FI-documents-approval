@@ -1,0 +1,13 @@
+ALV-report-FI-documents-approval/
+│
+├── src/                        # ABAP Source Code
+│   ├── ZICC_FI_R_DOC_APPROVAL.abap
+│   ├── ZICC_FI_R_DOC_APPROVAL_TOP.abap
+│   ├── ZICC_FI_R_DOC_APPROVAL_SEL.abap
+│   ├── ZICC_FI_R_DOC_APPROVAL_DAO.abap
+│   ├── ZICC_FI_R_DOC_APPROVAL_UI.abap
+│   └── ZICC_FI_R_DOC_APPROVAL_PF_ST.abap
+│
+├── README.md                   # Concise explanation about the project
+├── .gitignore
+└── LICENSE			# GNU General Public License 3 (GPL v3)
